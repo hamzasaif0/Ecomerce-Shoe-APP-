@@ -1,0 +1,15 @@
+.maindiv{
+    display: flex;
+ /* gap: 100rem; */
+ justify-content: space-between;
+}
+.maindiv h2{
+    margin-left: 50px;
+}
+.maindiv h3{
+    margin-right: 5rem;
+    
+}
+.maindiv h3:hover{
+    cursor: pointer;
+}

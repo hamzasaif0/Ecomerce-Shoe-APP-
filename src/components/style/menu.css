@@ -1,0 +1,37 @@
+.menu-layout {
+  display: flex;
+    align-items: flex-start;
+}
+
+/* Sidebar with its OWN scroll */
+.sidebar {
+  width: 250px;              /* 500px is too wide, optional */
+  padding: 20px;
+  position: sticky;
+  top: 0;
+        
+  background: #fff;
+  border-right: 1px solid #e5e5e5;
+}
+
+/* Buttons */
+.sidebar button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  cursor: pointer;
+  background-color: white;
+  color: black;
+  font-size: large;
+  border: none;
+  text-align: left;
+}
+
+/* .menu-section {
+  flex: 1;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+} */

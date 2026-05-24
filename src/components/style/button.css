@@ -1,0 +1,11 @@
+.crt-btn{
+     background-color: white;
+     border : none;
+     display: flex;
+
+}
+
+.crt-btn:hover{
+    background-color: white;
+    color:cadetblue
+}

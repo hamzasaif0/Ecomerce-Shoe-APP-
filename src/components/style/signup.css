@@ -1,0 +1,168 @@
+.signup-main1{
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 120vh;
+    gap: 30px;
+}
+/* form{
+    width: 100%;
+} */
+ .form-signup{
+    width: 100%;
+ }
+.signup-main1 input{
+    height: 50px;
+    font-size: medium;
+    padding: 10px;
+    border-radius: 10px;
+     border: 2px solid gray;
+}
+.signup-main1 button{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    width: 150px;
+    height: 40px;
+    border: none;
+    font-size: medium;
+    font-weight: 500;
+    margin-left: 280px;
+    margin-top: 10px;
+}
+.signup-main1 button:hover{
+    background-color: rgb(43, 42, 42);
+}
+.email1{
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+}
+.div1-1{
+  
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 25%;
+     
+}
+.div1-1 input{
+    width: 45%;
+    height: 50px;
+   padding: 10px;
+   font-size: medium;
+    
+}
+.dropdown1{
+    display: flex;
+    flex-direction: column;
+  
+    width: 25%;
+   
+}
+.dropdown1 {
+  position: relative;
+
+}
+
+.dropdown1 select {
+  width: 100%;
+  height: 50px;
+  padding: 10px 40px 10px 10px; /* space for icon */
+  border-radius: 10px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: white;
+  font-size: medium;
+  border: 2px solid gray;
+}
+
+.dropdown-icon1{
+  position: absolute;
+  right: 15px;
+  top: 70%;
+  transform: translateY(-50%);
+  pointer-events: none; /* click passes to select */
+  font-size: 24px;
+  
+}
+.dob1{
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+    
+}
+.dobin2-1{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.dobin2-1 input[name='date']{
+    width: 135px;
+    border: 2px solid gray;
+}
+.dobin2-1 input[name='day']{
+    width: 135px;
+     border: 2px solid gray;
+}
+.dobin2-1 input[name='year']{
+    width: 180px;
+     border: 2px solid gray;
+}
+.dob1 p{
+    font-size: x-small;
+     color: gray;
+}
+.check1{
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    align-items: center;
+    width: 25%;
+
+    margin-bottom: -20px;
+}
+.check1 input{
+    width: 20px;
+    height: 20px;
+     accent-color: black;
+}
+.heading-sign1{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.password-wrapper1 {
+  position: relative;
+  width: 25%;
+}
+
+.password-wrapper1 input {
+  width: 100%;
+  padding: 12px 40px 12px 12px; /* space for eye */
+  border-radius: 8px;
+  border: 2px solid gray;
+}
+
+.eye-icon1 {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 22px;
+  color: black;
+}
+
+.eye-icon1:hover {
+  color: #000;
+}
+.password-error1 {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}

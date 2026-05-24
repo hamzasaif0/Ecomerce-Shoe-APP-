@@ -1,0 +1,76 @@
+.main-div {
+  display: flex;
+  margin-top: 40px;
+  justify-content: space-evenly;
+}
+
+/* IMAGE CONTAINER */
+.shoepic {
+  position: sticky;
+  top: 20px;              /* ✅ REQUIRED */
+  align-self: flex-start; /* ✅ important for flex */
+}
+
+/* IMAGE */
+.shoepic img {
+  height: 80vh;
+}
+
+/* SIZE DETAIL */
+.sizedetail {
+  width: 25%;
+ 
+  margin-left: -350px;
+  
+}
+.prname{
+    margin-left: 10px;
+    font-weight: 500;
+}
+.tag{
+    margin-left: 10px;
+    margin-top: -20px;
+    color: grey;
+}
+.price{
+    margin-left: 10px;
+    margin-top: -4px;
+    font-weight: 500;
+    
+}
+.bagbtn{
+    width: 100%;
+    height: 50px;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    font-size: larger;
+     margin-top: 20px
+}
+.ship , .pick{
+    font-weight: 400;
+     margin-top: 20px;
+      margin-left: 10px;
+}
+.colordiv{
+     margin-left: 10px;
+    background-color: rgb(236, 234, 234);
+    font-weight: 400;
+    font-size: medium;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 80%;
+    height: 100px;
+    margin-left: 50px;
+     margin-top: 20px
+
+}
+.para{
+     margin-left: 10px;
+    font-weight: 400;
+    font-size: medium;
+    margin-top: 20px
+}
+
