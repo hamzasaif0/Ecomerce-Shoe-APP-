@@ -1,0 +1,237 @@
+
+/* Form button{
+    
+} */
+ .Div{
+     /* border: 2px solid black; */
+     height: 95vh;
+     
+ }
+ .written h1{
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 37px;
+
+ }
+ .written p{
+    font-weight: 600;
+    font-style: bold;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 100%;
+    color:#5A5959;
+ }
+ .written{
+    /* border: 2px solid rgb(214, 30, 30); */
+    width: 70%;
+    height: 15vh;
+    margin-left: 20px;
+    margin-top: 80px;
+
+ }
+ .Form{
+    /* border: 2px solid black; */
+ display: flex;
+    height: 80vh;
+ }
+ /* .div1,.div2{
+     border: 2px solid black;
+ } */
+ .div1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+ }
+ form{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+       margin-top: 40px;
+       position: relative;
+   
+ }
+ /* form label{
+    position:absolute;
+    margin-top: -10px;
+    
+ } */
+ .name,.Email{
+    height: 40px;
+    margin: 10px;
+    padding: 10px;
+    font-size: large;
+ } 
+ #text{
+    margin: 10px;
+     padding: 10px;
+    font-size: large;
+    width: 472px;
+ }
+.forminput {
+    /* border: 2px orange; */
+    width: 90%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+ 
+    
+}
+/* l1{
+    display: flex;
+    flex-direction: column;
+  
+} */
+ input{
+    width: 472px;
+    height: 40px;
+    /* gap: 20px; */
+    
+}
+.buttons{
+   width: 90%;
+   display: flex;
+   align-items:center ; 
+   justify-content: space-between;
+  height: 5vh;
+  margin-top: -200px;
+   
+}
+.support{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+     background-color: black;
+     width: 40%;
+     height: 55px;
+     border-radius: 10px;
+     color: white;
+     font-size: 20px;
+}
+.viaemail{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+        margin-top: 20px;
+    width: 40%;
+    height: 5vh;
+    border-radius: 10px;
+    background-color:white;
+    color: black;
+    font-size: 20px;
+}
+.div2{
+    width: 50%;
+}
+.service{
+    height: 100%;
+    width: 100%;
+}
+.submit{
+      justify-content: center;
+    align-items: center;
+    gap: 30px;
+     background-color: black;
+     width: 20%;
+     height: 55px;
+     border-radius: 10px;
+     color: white;
+     font-size: 20px;
+
+}
+ .btndiv{
+    margin-top: -50px;
+    margin-left:300px;
+
+ }
+ /* button:hover{
+    cursor: pointer;
+    background-color: rgb(56, 52, 48);
+ } */
+/* ===== Responsive overrides (mobile/tablet) — desktop layout above is untouched ===== */
+@media (max-width: 1024px){
+  .written{
+    width: 90%;
+  }
+  #text, input{
+    width: 100%;
+  }
+}
+
+@media (max-width: 900px){
+  .Div{
+    height: auto;
+    padding-bottom: 40px;
+  }
+  .written{
+    height: auto;
+    margin-left: 0;
+    margin-top: 40px;
+    padding: 0 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .written h1{
+    font-size: 34px;
+    line-height: 1.2;
+  }
+  .Form{
+    flex-direction: column;
+    height: auto;
+    padding: 0 20px;
+    gap: 30px;
+  }
+  .div1, .div2{
+    width: 100%;
+  }
+  .buttons{
+    flex-direction: column;
+    height: auto;
+    margin-top: 20px;
+    gap: 15px;
+  }
+  .support{
+    width: 100%;
+  }
+  .viaemail{
+    width: 100%;
+  }
+  .forminput{
+    width: 100%;
+    height: auto;
+  }
+  form{
+    width: 100%;
+    margin-top: 20px;
+  }
+  #text{
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .name, .Email{
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .div2{
+    height: 250px;
+  }
+  .service{
+    height: 100%;
+    object-fit: cover;
+  }
+  .btndiv{
+    margin-top: 20px;
+    margin-left: 0;
+    text-align: center;
+  }
+  .submit{
+    width: 60%;
+    margin: 0 auto;
+  }
+}

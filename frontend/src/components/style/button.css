@@ -1,0 +1,43 @@
+.crt-btn{
+     background-color: white;
+     border : none;
+     display: flex;
+     cursor: pointer;
+     align-items: center;
+     justify-content: center;
+}
+
+.crt-btn:hover{
+    background-color: white;
+    color:cadetblue
+}
+
+/* Give action buttons (Close / Submit / Go to Checkout) real visual weight */
+.crt-btn:not(.text-only){
+    background-color: #000;
+    color: #fff;
+    padding: 10px 26px;
+    border-radius: 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.crt-btn:not(.text-only):hover{
+    background-color: #222;
+    color: #fff;
+}
+
+.crt-btn.text-only{
+    background: none;
+    color: #000;
+    font-weight: 500;
+    padding: 8px 10px;
+    border-radius: 8px;
+}
+
+.crt-btn.text-only:hover{
+    background-color: rgba(0,0,0,0.06);
+    color: #000;
+}

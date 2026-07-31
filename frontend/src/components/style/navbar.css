@@ -1,0 +1,121 @@
+
+.maindiv{
+    display: flex;
+    align-items: center;
+    
+}
+.navbar{
+width: 100%;
+margin-left: -80px;
+
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+Link{
+    list-style: none;
+    font-size: larger;
+  
+}
+a:hover{
+    cursor: pointer;
+    color: chocolate;
+    
+   
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+.login{
+   
+    margin-right: 100px;
+    height: 2.5rem;
+    width: 7rem;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+.nikeimg{
+    height: 10vh;
+    margin-top: 25px;
+    margin-left: 70px;
+}
+/* ===== Responsive overrides (mobile/tablet) — desktop layout above is untouched ===== */
+.hamburger-btn{
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: black;
+    margin-right: 15px;
+}
+.login-mobile{
+    display: none;
+}
+
+@media (max-width: 1024px){
+    .nikeimg{
+        margin-left: 30px;
+    }
+    .login{
+        margin-right: 30px;
+    }
+}
+
+@media (max-width: 768px){
+    .maindiv{
+        justify-content: space-between;
+        padding: 0 10px;
+        flex-wrap: wrap;
+        position: relative;
+    }
+    .nikeimg{
+        height: 6vh;
+        margin-top: 10px;
+        margin-left: 10px;
+    }
+    .hamburger-btn{
+        display: block;
+        order: 3;
+        margin-left: auto;
+        margin-right: 10px;
+    }
+    .navbar{
+        width: 100%;
+        margin-left: 0;
+        order: 4;
+    }
+    .navbar ul{
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        width: 100%;
+        padding: 15px 20px;
+        background: white;
+        position: absolute;
+        left: 0;
+        top: 100%;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        z-index: 50;
+    }
+    .navbar ul.mobile-open{
+        display: flex;
+    }
+    .login-desktop{
+        display: none;
+    }
+    .login-mobile{
+        display: inline-block;
+        margin: 5px 0 0 0;
+        width: auto;
+        padding: 0 20px;
+    }
+}

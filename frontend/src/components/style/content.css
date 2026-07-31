@@ -1,0 +1,171 @@
+.main{
+    /* border: 2px solid black; */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+.content,.content-image{
+    height: 80vh;
+    /* border: 2px solid black; */
+    width: 40%;
+}
+.content-image{
+    display: flex;
+align-items: center;
+justify-content: center;
+
+
+
+}
+.content-image img{
+    width: 100%;
+    height: 100%;
+}
+.content h1{
+    font-weight: 1000;
+    font-size: 108px;
+    line-height: 100px;
+}
+
+.content p{
+    margin-left: 7px;
+    font-weight: 600;
+    color: rgb(158, 112, 112);
+}
+.contentbtn{
+    display: flex;
+    justify-content: space-around;
+
+}
+.shop p{
+    font-weight: 400;
+    color: black;
+}
+.shop img{
+    height: 8vh;
+    margin: 20px;
+   
+}
+.contentbtn{
+    height: 40px;
+}
+.primary{
+    background-color: black;
+    color: white;
+    width: 100px;
+    border-radius: 20px;
+}
+.secondary{
+background: transparent;
+width: 100px;
+
+border-radius: 20px ;
+color: black;
+}
+button:hover{
+    cursor: pointer;
+    background-color: rgb(58, 56, 56);
+}
+.content-footer{
+  
+    display: flex ;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.footerlist{
+    display: flex;
+    gap: 60px;
+}
+.footerlist p {
+    font-weight: 300;
+}
+.footerlist p:hover{
+    font-weight: 600;
+}
+.lastdiv{
+    display: flex;
+    gap: 300px;
+}
+.help p ,.company p, .discount p ,.resources p{
+font-weight: 300;
+}
+.help p:hover ,.company p:hover, .discount p:hover ,.resources p:hover{
+font-weight: 600;
+}
+.content-footer hr {
+  border: none;           /* remove default border */
+  height: 2px;            /* thickness */
+  background-color: #ccc; /* color of line */
+  margin: 20px 0;         /* spacing top/bottom */
+  width: 100%;            /* full width */
+}
+/* ===== Responsive overrides (mobile/tablet) — desktop layout above is untouched ===== */
+@media (max-width: 1024px){
+  .content h1{
+    font-size: 70px;
+    line-height: 72px;
+  }
+}
+
+@media (max-width: 900px){
+  .main{
+    height: auto;
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+  .content, .content-image{
+    width: 100%;
+    height: auto;
+  }
+  .content-image{
+    order: -1;
+  }
+  .content-image img{
+    height: auto;
+    max-width: 100%;
+  }
+  .content h1{
+    font-size: 48px;
+    line-height: 52px;
+    text-align: center;
+  }
+  .content p{
+    margin-left: 0;
+    text-align: center;
+  }
+  .contentbtn{
+    justify-content: center;
+    gap: 20px;
+  }
+  .shop{
+    flex-direction: column;
+    text-align: center;
+  }
+  .footerlist{
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    text-align: center;
+  }
+  .lastdiv{
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px){
+  .content h1{
+    font-size: 34px;
+    line-height: 40px;
+  }
+  .primary, .secondary{
+    width: 120px;
+  }
+}

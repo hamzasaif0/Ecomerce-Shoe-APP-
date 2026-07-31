@@ -1,0 +1,26 @@
+.maindiv{
+    display: flex;
+ /* gap: 100rem; */
+ justify-content: space-between;
+}
+.maindiv h2{
+    margin-left: 50px;
+}
+.maindiv h3{
+    margin-right: 5rem;
+    
+}
+.maindiv h3:hover{
+    cursor: pointer;
+}
+/* ===== Responsive overrides (mobile/tablet) — desktop layout above is untouched ===== */
+@media (max-width: 600px){
+  .maindiv h2{
+    margin-left: 15px;
+    font-size: 1.2rem;
+  }
+  .maindiv h3{
+    margin-right: 1rem;
+    font-size: 1rem;
+  }
+}
